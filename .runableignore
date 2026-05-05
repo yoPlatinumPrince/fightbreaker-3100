@@ -1,0 +1,11 @@
+node_modules/
+.git/
+preview.png
+preview2.png
+preview3.png
+preview_final.png
+skills/
+vite/
+*.log
+bun.lock
+package-lock.json
